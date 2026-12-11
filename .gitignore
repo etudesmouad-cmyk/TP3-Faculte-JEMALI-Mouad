@@ -1,0 +1,18 @@
+# Clés privées et secrets
+auth-service/keys/private.pem
+**/keys/private.pem
+
+# Fichiers compilés
+**/target/
+
+# Configuration locale sensible
+.env
+application-local.properties
+
+# Donnees locales Kafka (KRaft)
+kafka-data/
+
+# Journaux et fichiers temporaires
+*.log
+*.tmp
+.DS_Store

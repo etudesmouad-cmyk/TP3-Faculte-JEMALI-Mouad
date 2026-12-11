@@ -1,0 +1,21 @@
+server:
+  port: 9000
+
+spring:
+  application:
+    name: auth-service
+
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+
+app:
+  security:
+    jwt:
+      issuer: http://localhost:9000
+      audience: faculte-api
+      key-id: faculte-key-1
+      private-key: file:./keys/private.pem
+      public-key: file:./keys/public.pem
+      access-token-validity: 900
+      refresh-token-validity: 604800
