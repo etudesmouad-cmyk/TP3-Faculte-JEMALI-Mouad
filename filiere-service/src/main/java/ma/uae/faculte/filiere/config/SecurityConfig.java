@@ -87,7 +87,9 @@ public class SecurityConfig {
                             "/swagger-ui/**",
                             "/swagger-ui.html"
                     ).permitAll()
-                    .requestMatchers(HttpMethod.GET, "/api/filieres/**")
+                    .requestMatchers(HttpMethod.GET, "/api/filieres")
+                    .hasRole("ADMIN")
+                    .requestMatchers(HttpMethod.GET, "/api/filieres/{id}")
                     .hasAnyRole("ADMIN", "USER")
                     .requestMatchers(
                             HttpMethod.POST,
